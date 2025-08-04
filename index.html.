@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trương Tuấn Khang - Developer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      color: #fff;
+      background: rgba(0, 0, 0, 0.7);
+      overflow-x: hidden;
+    }
+
+    video.bg-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      min-width: 100vw;
+      min-height: 100vh;
+      z-index: -1;
+      object-fit: cover;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      color: #00ffff;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00ffff;
+    }
+
+    section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    #hero img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 3px solid #00ffff;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 10px auto;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      background: rgba(0, 0, 0, 0.8);
+    }
+
+    .socials a {
+      color: #00ffff;
+      text-decoration: underline;
+    }
+
+    .typing {
+      border-right: .1em solid #fff;
+      white-space: nowrap;
+      overflow: hidden;
+      animation: typing 4s steps(30, end), blink .75s step-end infinite;
+      display: inline-block;
+      width: 0;
+    }
+
+    @keyframes typing {
+      from {
+        width: 0;
+      }
+      to {
+        width: 100%;
+      }
+    }
+
+    @keyframes blink {
+      50% {
+        border-color: transparent;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Video nền -->
+  <video class="bg-video" autoplay muted loop>
+    <source src="https://www.youtube.com/embed/dr147S_qAZE?autoplay=1&mute=0&loop=1&playlist=dr147S_qAZE" type="video/mp4">
+  </video>
+
+  <!-- Nhạc nền -->
+  <iframe width="0" height="0" src="https://www.youtube.com/embed/dr147S_qAZE?autoplay=1&mute=0&loop=1&playlist=dr147S_qAZE" frameborder="0" allow="autoplay" allowfullscreen></iframe>
+
+  <!-- Header nav -->
+  <header>
+    <h1>khangshark123</h1>
+    <nav>
+      <a href="#hero">Giới thiệu</a>
+      <a href="#skills">Kỹ năng</a>
+      <a href="#projects">Dự án</a>
+      <a href="#contact">Liên hệ</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero">
+    <img src="https://images-ext-1.discordapp.net/external/BIR9G_yf9mZc7CjHJld-0jKHdRic0z3Js24NQxPva9o/%3Fsize%3D4096/https/cdn.discordapp.com/avatars/1272695241660698729/e393efb84c0eeff290dccb6bfddde013.png?format=webp&quality=lossless&width=720&height=720" alt="Avatar">
+    <h2 class="typing">Trương Tuấn Khang</h2>
+    <p>Developer | Bot Maker | Full Stack Beginner 🚀</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Kỹ năng</h2>
+    <p>HTML, CSS, JavaScript, Discord.js, Replit, GitHub, Node.js</p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Dự án</h2>
+    <p>Code Bot cho server Violet Family và hiện tại Khang cũng là owner của server!</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Liên hệ</h2>
+    <p>Email: khangsadboy2607@gmail.com</p>
+    <p>Facebook: <a class="socials" href="https://www.facebook.com/tuan.khang.374463/" target="_blank">/tuan.khang.374463</a></p>
+    <p>Discord: khangshark123</p>
+  </section>
+
+  <!-- Footer -->
+  <div class="footer">
+    &copy; 2025 • Made by khangshark123 🦈
+  </div>
+</body>
+</html>
